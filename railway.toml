@@ -1,7 +1,8 @@
 # Railway — https://docs.railway.com/guides/config-as-code
+# Set NODE_ENV=production in Railway → Variables (do not put VAR=value in startCommand — Railway treats the first token as the binary).
 [build]
 builder = "nixpacks"
 
 [deploy]
-startCommand = "NODE_ENV=production node backend/server.js"
+startCommand = "node backend/server.js"
 restartPolicyType = "ON_FAILURE"
