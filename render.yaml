@@ -1,0 +1,14 @@
+# Render Blueprint — https://render.com/docs/blueprint-spec
+services:
+  - type: web
+    name: hrms-lite
+    runtime: node
+    plan: free
+    buildCommand: npm install && npm run build
+    startCommand: node backend/server.js
+    envVars:
+      - key: NODE_ENV
+        value: production
+    # Optional: add a persistent disk in Render dashboard and set:
+    #   mount path: /data
+    #   env: DATA_DIR=/data

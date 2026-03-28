@@ -1,0 +1,9 @@
+# Railway / Nixpacks — build frontend then run one Node process
+[phases.setup]
+nixPkgs = ["nodejs_20"]
+
+[phases.build]
+cmds = ["npm run build"]
+
+[start]
+cmd = "node backend/server.js"

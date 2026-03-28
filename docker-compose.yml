@@ -1,0 +1,15 @@
+services:
+  hrms:
+    build: .
+    ports:
+      - "5050:5050"
+    environment:
+      NODE_ENV: production
+      PORT: "5050"
+      DATA_DIR: /data
+    volumes:
+      - hrms-data:/data
+    restart: unless-stopped
+
+volumes:
+  hrms-data:
