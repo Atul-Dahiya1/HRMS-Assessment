@@ -6,4 +6,4 @@ nixPkgs = ["nodejs_20"]
 cmds = ["npm run build"]
 
 [start]
-cmd = "node backend/server.js"
+cmd = "NODE_ENV=production node backend/server.js"

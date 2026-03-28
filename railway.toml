@@ -1,0 +1,7 @@
+# Railway — https://docs.railway.com/guides/config-as-code
+[build]
+builder = "nixpacks"
+
+[deploy]
+startCommand = "NODE_ENV=production node backend/server.js"
+restartPolicyType = "ON_FAILURE"
